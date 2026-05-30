@@ -42,7 +42,7 @@ function extractTimeRanges(text: string) {
 function detectDays(text: string) {
   const days: string[] = [];
 
-  if (/\bmon(?:day)?\s*-\s*fri(?:day)?\b/i.test(text)) {
+  if (/\bmon(?:day)?\s*(?:-|to|–|—)\s*fri(?:day)?\b/i.test(text)) {
     days.push('Monday to Friday');
   }
 
